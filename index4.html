@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" 
+        content="width=device-width, initial-scale=1.0">
+  <meta name="description" 
+        content="Simulasi kasir mini">
+  <meta name="robots" content="noindex, nofollow">
+  <title>warung mini | Praktikum Pemrograman Web 1</title>
+  <link rel="stylesheet" href="style4.css">
+
+  <!-- Data harus dimuat lebih dulu -->
+  <script src="produk4.js" defer></script>
+  <script src="app4.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <strong> Warung Mini</strong>
+      <span>Tugas Praktikum Web 1 | Kelompok 11</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Sistem Kasir dan Keranjang Belanja</h1>
+    <p class="pengantar">
+      Praktikum ini sebagai evaluasi materi yang sudah dipelajari.
+    </p>
+
+    <p id="pesan" class="pesan"
+      role="status" aria-live="polite"></p>
+
+    <div class="layout">
+      <section class="panel"
+        aria-labelledby="judulProduk">
+        <h2 id="judulProduk">Daftar Produk</h2>
+
+        <div class="filter">
+          <label for="cari">Cari produk</label>
+          <input id="cari" type="search"
+            placeholder="Ketik nama produk...">
+
+          <label for="kategori">Kategori</label>
+          <select id="kategori">
+            <option value="semua">Semua kategori</option>
+          </select>
+        </div>
+
+        <div id="daftarProduk" class="produk-grid"></div>
+      </section>
+
+      <aside class="panel"
+        aria-labelledby="judulKeranjang">
+        <h2 id="judulKeranjang">Keranjang Belanja</h2>
+
+        <div id="daftarKeranjang"></div>
+
+        <div class="ringkasan">
+          <p>
+            Jumlah barang
+            <strong id="jumlahBarang">0</strong>
+          </p>
+
+          <p>
+            Subtotal
+            <strong id="subtotal">Rp0</strong>
+          </p>
+          <label for="diskon">Diskon (%)</label>
+          <input type="number" id="diskon"
+            min="0" max="50" value="0">
+
+          <p>
+            Potongan
+            <strong id="potongan">Rp0</strong>
+          </p>
+
+          <p class="total">
+            Total
+            <strong id="total">Rp0</strong>
+          </p>
+
+          <label for="bayar">
+          Uang pembayaran (Rp)
+        </label>
+        <input type="number" id="bayar"
+          min="0" placeholder="Contoh: 100000">
+
+        <p>
+          Kembalian
+          <strong id="kembalian">Rp0</strong>
+        </p>
+
+        <button id="prosesBayar" type="button">
+          Proses Pembayaran
+        </button>
+
+        <button id="kosongkan"
+          class="sekunder" type="button">
+          Kosongkan Keranjang
+        </button>
+      </div>
+    </aside>
+
+    </div>
+    </main>
+
+    <footer class="container">
+        Simulasi pembelajaran - bukan toko online sesungguhnya.
+    </footer>
+    
+</body>
+</html>
